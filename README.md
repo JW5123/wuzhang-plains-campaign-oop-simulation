@@ -1,16 +1,19 @@
 # wuzhang-plains-campaign-oop-simulation
 
-`高等軟體工程`專案。依據提供的改編故事及 UML 類別圖實作。
+高等軟體工程專案。依據提供的改編故事及 UML 類別圖實作。
 
-## 在 Windows 執行
+## Windows x64 可攜版（免安裝 Java）
 
-git clone 後雙擊 run.cmd，或在專案目錄用 PowerShell 執行下列指令。
+將 `dist/Wuzhang-Windows-x64.zip` 複製到目標電腦，選擇「全部解壓縮」，開啟 `Wuzhang` 資料夾並雙擊 `run.cmd`。可離線執行。搬移時請保留同一資料夾中的 `story.jar`、`run.cmd` 和整個 `runtime` 目錄。
+
+## 執行及打包
+
+開發端需要 Windows x64 JDK 21。將 `JAVA_HOME` 設為 JDK 目錄後，在專案根目錄執行下列 PowerShell 指令。
 
 ```powershell
-.\run.cmd
+.\run.cmd        # 編譯 diagram 和 story，啟動 story.Main
+.\package.ps1    # 重新編譯 story 並產生 dist/Wuzhang-Windows-x64.zip
 ```
-
-啟動檔優先使用 C:\Java\jdk-21.0.3+9\bin，其他電腦則讀取 JAVA_HOME。它會暫時切換終端機為 UTF-8，編譯到 out，執行 story.Main。若用 IDE，請選 JDK 21，以專案根目錄為原始碼根目錄。
 
 ## 操作
 
