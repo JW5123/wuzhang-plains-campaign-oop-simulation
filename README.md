@@ -1,6 +1,6 @@
 # wuzhang-plains-campaign-oop-simulation
 
-高等軟體工程專案。依據提供的改編故事及 UML 類別圖實作。
+高等軟體工程專案。依據改編的故事及 UML 類別圖實作。
 
 ## Windows x64 可攜版（免安裝 Java）
 
